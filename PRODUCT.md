@@ -21,19 +21,17 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 ## Operating Context
 
 - Site public servi sur `florian.tranier.dev` (fichier `CNAME`), depuis le dépôt `FlorianTranier.github.io`.
-- Une page d'accueil (présentation, expérience, projets personnels) et une fiche par projet.
+- Une page d'accueil en anglais (`/`) et en français (`/fr/`) : produits, métier, contact. Quatre projets ont une fiche, en anglais.
 - Liens sortants : GitHub, LinkedIn, email `florian@tranier.dev`, planeswalkerhub.com. Le blog `blog.tranier.dev` n'est cité que dans les données structurées.
 
 ## Capabilities and Constraints
 
 - **Ferme :** HTML/CSS statique, sans framework ni étape de build.
-- **Langues :** le site doit exister en anglais et en français. Seul l'anglais existe aujourd'hui.
+- **Langues :** le site doit exister en anglais et en français. L'anglais est à la racine, le français sous `/fr/`, sans redirection automatique. Les fiches projet restent à traduire.
 - **URL :** les adresses des pages peuvent changer, fusionner ou disparaître librement. En cas de changement, mettre à jour `sitemap.xml`, les URL canoniques et les liens internes.
-- **À ajouter au site :** PlaneswalkerHub (le site lui-même), Jonction et Yauviz, absents aujourd'hui.
 - **Statut des projets :** Florian les maintient tous en parallèle. Ils n'ont pas d'ordre et ne doivent pas être numérotés ; PlaneswalkerHub et Gam8 sont les plus aboutis.
 - **Expérience et projets :** à égalité sur le site.
-- **Décisions ouvertes :**
-  - L'organisation des deux langues (URL, langue par défaut, sélecteur) n'est pas décidée.
+- **Décision ouverte :** la refonte des quatre fiches projet, qui gardent leur ancien style.
 
 ## Brand Commitments
 
