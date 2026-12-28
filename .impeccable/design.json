@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T23:07:56+00:00",
+  "title": "Design System: Florian Tranier",
+  "extensions": {
+    "colorMeta": {
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Papier ciel",
+        "canonical": "#dce8f2"
+      },
+      "sheet-lit": {
+        "role": "neutral",
+        "displayName": "Papier éclairé",
+        "canonical": "#e6eff7"
+      },
+      "sheet-hover": {
+        "role": "neutral",
+        "displayName": "Papier survolé",
+        "canonical": "#f4f8fc"
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Encre bleu nuit",
+        "canonical": "#1b2c5a"
+      },
+      "fold": {
+        "role": "neutral",
+        "displayName": "Gris de pli",
+        "canonical": "#7f8fae"
+      },
+      "move": {
+        "role": "secondary",
+        "displayName": "Corail mobile",
+        "canonical": "#e5492a"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nom et titres de section."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Grands volets."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Autres volets."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Texte des grands volets produit."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texte courant."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, rôles, appels de lien."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "clock",
+        "value": "18s",
+        "purpose": "Horloge commune ; chaque dessin est décalé de (--n / 7 + 0.9) tour."
+      },
+      {
+        "name": "ease-piece",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Courbe par défaut des pièces mobiles ; certaines utilisent ease-in-out."
+      },
+      {
+        "name": "hover-fill",
+        "value": "0.25s ease-out",
+        "purpose": "Fond du volet et remplissage du dessin au survol."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "menu",
+        "value": "1299px"
+      },
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "phone",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Volet produit",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Case de notice entièrement cliquable.",
+      "html": "<article class=\"ds-panel\"><h3><a href=\"#\">ServeLink</a></h3><p>Shares any folder over HTTP, behind an API key. <span class=\"ds-go\">How it works</span></p></article>",
+      "css": ".ds-panel { position: relative; padding: 20px 24px 16px 22px; background: #dce8f2; font-family: Onest, sans-serif; color: #1b2c5a; font-size: 1.0625rem; line-height: 1.45; border: dashed #7f8fae; border-width: 0 2px 2px 0; transition: background-color 0.25s ease-out; } .ds-panel:hover { background: #f4f8fc; } .ds-panel h3 { margin: 0; font-size: 1.4375rem; line-height: 1.1; letter-spacing: -0.02em; } .ds-panel p { margin: 6px 0 0; } .ds-panel a { color: inherit; text-decoration: none; } .ds-panel a::after { content: \"\"; position: absolute; inset: 0; } .ds-panel a:focus-visible { outline: none; } .ds-panel a:focus-visible::after { outline: 3px solid #1b2c5a; outline-offset: -7px; } .ds-go { font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }"
+    },
+    {
+      "name": "Volet éclairé",
+      "kind": "card",
+      "refersTo": "panel-lit",
+      "description": "Variante de ton pour distinguer des voisins.",
+      "html": "<article class=\"ds-panel ds-lit\"><h3><a href=\"#\">ServeLink</a></h3><p>Shares any folder over HTTP, behind an API key. <span class=\"ds-go\">How it works</span></p></article>",
+      "css": ".ds-panel { position: relative; padding: 20px 24px 16px 22px; background: #dce8f2; font-family: Onest, sans-serif; color: #1b2c5a; font-size: 1.0625rem; line-height: 1.45; border: dashed #7f8fae; border-width: 0 2px 2px 0; transition: background-color 0.25s ease-out; } .ds-panel:hover { background: #f4f8fc; } .ds-panel h3 { margin: 0; font-size: 1.4375rem; line-height: 1.1; letter-spacing: -0.02em; } .ds-panel p { margin: 6px 0 0; } .ds-panel a { color: inherit; text-decoration: none; } .ds-panel a::after { content: \"\"; position: absolute; inset: 0; } .ds-panel a:focus-visible { outline: none; } .ds-panel a:focus-visible::after { outline: 3px solid #1b2c5a; outline-offset: -7px; } .ds-go { font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; } .ds-lit { background: #e6eff7; }"
+    },
+    {
+      "name": "Lien de navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Menu d'en-tête.",
+      "html": "<a class=\"ds-nav\" href=\"#\">Products</a>",
+      "css": ".ds-nav { font-family: Onest, sans-serif; color: #1b2c5a; font-weight: 600; text-decoration: none; padding: 6px 0; } .ds-nav:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; } .ds-nav:focus-visible { outline: 3px solid #1b2c5a; outline-offset: 4px; }"
+    },
+    {
+      "name": "Case de pause",
+      "kind": "input",
+      "refersTo": "pause-checkbox",
+      "description": "Met tous les dessins en pause.",
+      "html": "<label class=\"ds-still\"><input type=\"checkbox\">Pause drawings</label>",
+      "css": ".ds-still { display: flex; align-items: center; gap: 9px; padding: 6px 0; cursor: pointer; font-family: Onest, sans-serif; color: #1b2c5a; font-weight: 600; } .ds-still input { appearance: none; margin: 0; width: 20px; height: 20px; border: 2px solid #1b2c5a; border-radius: 4px; cursor: pointer; } .ds-still input:checked { background: #1b2c5a; box-shadow: inset 0 0 0 3px #dce8f2; } .ds-still input:focus-visible { outline: 3px solid #1b2c5a; outline-offset: 4px; }"
+    },
+    {
+      "name": "Dos de la notice",
+      "kind": "custom",
+      "refersTo": "back",
+      "description": "Contact sur feuille encrée.",
+      "html": "<footer class=\"ds-back\"><h2>Contact</h2><a href=\"mailto:florian@tranier.dev\">florian@tranier.dev</a></footer>",
+      "css": ".ds-back { padding: 72px clamp(20px, 3.4vw, 48px); background: #1b2c5a; color: #dce8f2; font-family: Onest, sans-serif; } .ds-back h2 { margin: 0; font-size: clamp(2.25rem, 3.2vw, 2.875rem); line-height: 1.1; letter-spacing: -0.03em; } .ds-back a { display: inline-block; margin-top: 20px; color: inherit; font-size: clamp(1.375rem, 3vw, 2.125rem); font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; } .ds-back a:focus-visible { outline: 3px solid #dce8f2; outline-offset: 4px; }"
+    },
+    {
+      "name": "Dessin à pièce mobile",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Trait encre, pièce corail qui repose entre deux tours.",
+      "html": "<svg class=\"ds-draw\" viewBox=\"0 0 120 60\" aria-hidden=\"true\"><path d=\"M10 50h100\"/><rect x=\"18\" y=\"20\" width=\"24\" height=\"30\" rx=\"3\"/><rect class=\"ds-hot\" x=\"78\" y=\"20\" width=\"24\" height=\"30\" rx=\"3\"/></svg>",
+      "css": ".ds-draw { display: block; width: 100%; fill: #dce8f2; stroke: #1b2c5a; stroke-width: 2.5px; stroke-linecap: round; stroke-linejoin: round; } .ds-draw * { vector-effect: non-scaling-stroke; } .ds-hot { stroke: #e5492a; animation: ds-lift 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; } @keyframes ds-lift { 0%, 28%, 100% { transform: none; } 6%, 13% { transform: translateY(-10px); } } @media (prefers-reduced-motion: reduce) { .ds-hot { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La notice dépliée",
+    "overview": "La page est une notice illustrée ouverte à plat : des volets inégaux séparés par des plis en pointillés, fermés en haut et en bas par un filet plein. Chaque volet explique une chose avec un seul petit dessin au trait, qui exécute ce que la chose fait. L'ensemble est calme, lisible, concret ; la couleur et le mouvement ne servent qu'à désigner la pièce qui agit.\n\nCe monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre uniquement la page d'accueil (`index.html`, `fr/index.html`, `home.css`). **Ce document ne décrit pas** `gam8.html`, `servelink.html`, `cre8call.html`, `planeswalkerhub.html` ni `style.css` : ces pages portent encore l'ancien monde et attendent leur refonte. Leurs valeurs ne font pas partie du système.",
+    "keyCharacteristics": [
+      "Papier bleu pâle, une seule encre bleu nuit, Onest.",
+      "Volets soudés en une feuille, jamais des cartes flottantes.",
+      "Dessins SVG en ligne, au trait d'épaisseur constante.",
+      "Le corail est réservé à la pièce qui bouge.",
+      "Une horloge commune de 18 s, avec une commande de pause."
+    ],
+    "rules": [
+      {
+        "name": "The Moving Piece Rule",
+        "body": "Le corail appartient uniquement à la pièce qui bouge. Il n'atteint que 3,17:1 sur le papier : il sert aux graphismes, jamais au texte.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Fill Rule",
+        "body": "Les formes d'un dessin se remplissent avec la couleur de leur volet (`--paper`), pour masquer ce qui est derrière et suivre le survol.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Sheet Rule",
+        "body": "Un volet ne se soulève, ne s'ombre et ne se détache jamais de la feuille.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** expliquer une chose par un dessin au trait qui exécute ce qu'elle fait.",
+      "**Do** faire commencer et finir chaque pièce animée dans sa pose de repos, sur l'horloge commune de 18s, décalée par `--n`.",
+      "**Do** garder la commande de pause, et montrer les poses de repos en mouvement réduit.",
+      "**Do** reporter chaque modification de dessin dans les deux fichiers HTML.",
+      "**Do** garder le site en HTML et CSS statiques, sans étape de build."
+    ],
+    "donts": [
+      "**Don't** utiliser le corail (`--move`) pour du texte, un lien, un fond ou un décor immobile.",
+      "**Don't** numéroter ni classer les produits.",
+      "**Don't** transformer les volets en cartes avec ombres, badges ou étiquettes.",
+      "**Don't** remplacer les dessins par des captures d'écran ou des icônes de catalogue.",
+      "**Don't** reprendre les valeurs de `style.css` : elles appartiennent à l'ancien monde."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "edabca4e4722f20488d94a68d898fa739e6c62015cc3b54b39b332ecf6e843fa"
+  }
+}
