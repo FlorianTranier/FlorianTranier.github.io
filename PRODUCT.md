@@ -21,17 +21,16 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 ## Operating Context
 
 - Site public servi sur `florian.tranier.dev` (fichier `CNAME`), depuis le dépôt `FlorianTranier.github.io`.
-- Une page d'accueil en anglais (`/`) et en français (`/fr/`) : produits, métier, contact. Quatre projets ont une fiche, en anglais.
+- Une page d'accueil en anglais (`/`) et en français (`/fr/`) : produits, métier, contact. Chaque produit a sa page, dans les deux langues : usage, puis fabrication.
 - Liens sortants : GitHub, LinkedIn, email `florian@tranier.dev`, planeswalkerhub.com. Le blog `blog.tranier.dev` n'est cité que dans les données structurées.
 
 ## Capabilities and Constraints
 
 - **Ferme :** HTML/CSS statique, sans framework ni étape de build.
-- **Langues :** le site doit exister en anglais et en français. L'anglais est à la racine, le français sous `/fr/`, sans redirection automatique. Les fiches projet restent à traduire.
+- **Langues :** le site doit exister en anglais et en français. L'anglais est à la racine, le français sous `/fr/`, sans redirection automatique.
 - **URL :** les adresses des pages peuvent changer, fusionner ou disparaître librement. En cas de changement, mettre à jour `sitemap.xml`, les URL canoniques et les liens internes.
 - **Statut des projets :** Florian les maintient tous en parallèle. Ils n'ont pas d'ordre et ne doivent pas être numérotés ; PlaneswalkerHub et Gam8 sont les plus aboutis.
 - **Expérience et projets :** à égalité sur le site.
-- **Décision ouverte :** la refonte des quatre fiches projet, qui gardent leur ancien style.
 
 ## Brand Commitments
 
@@ -45,11 +44,11 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
   - Gam8 (`gam8.html`) : bot Discord pour trouver des partenaires de jeu, avec lien d'installation.
   - ServeLink (`servelink.html`) : serveur de fichiers HTTP en Go, image Docker `blanymon/servelink`.
   - Cre8Call (`cre8call.html`) : bot Discord de salons vocaux temporaires.
-  - PlaneswalkerHub Tracker (`planeswalkerhub.html`) : bot Discord de suivi de parties Commander, lié à planeswalkerhub.com.
-- **Produits en ligne, sans fiche sur le site :**
-  - PlaneswalkerHub (`https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
-  - Jonction (`https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises.
-  - Yauviz (`https://yauviz.tech.tranier.dev`) : l'audio d'une vidéo YouTube, sans la vidéo, avec un visualiseur en temps réel.
+  - PlaneswalkerHub Tracker (`planeswalkerhub-tracker.html`) : bot Discord de suivi de parties Commander, lié à planeswalkerhub.com.
+- **Produits en ligne, au code privé :**
+  - PlaneswalkerHub (`planeswalkerhub.html`, `https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
+  - Jonction (`jonction.html`, `https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises.
+  - Yauviz (`yauviz.html`, `https://yauviz.tech.tranier.dev`) : l'audio d'une vidéo YouTube, sans la vidéo, avec un visualiseur en temps réel.
 - **Images :** `favicon.svg` et l'avatar GitHub, chargé à distance.
 - **Absents, à ne pas inventer :** captures d'écran des produits, chiffres d'usage, témoignages, clients, presse.
 

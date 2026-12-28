@@ -146,7 +146,7 @@
   ],
   "narrative": {
     "northStar": "La notice dépliée",
-    "overview": "La page est une notice illustrée ouverte à plat : des volets inégaux séparés par des plis en pointillés, fermés en haut et en bas par un filet plein. Chaque volet explique une chose avec un seul petit dessin au trait, qui exécute ce que la chose fait. L'ensemble est calme, lisible, concret ; la couleur et le mouvement ne servent qu'à désigner la pièce qui agit.\n\nCe monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre uniquement la page d'accueil (`index.html`, `fr/index.html`, `home.css`). **Ce document ne décrit pas** `gam8.html`, `servelink.html`, `cre8call.html`, `planeswalkerhub.html` ni `style.css` : ces pages portent encore l'ancien monde et attendent leur refonte. Leurs valeurs ne font pas partie du système.",
+    "overview": "La page est une notice illustrée ouverte à plat : des volets inégaux séparés par des plis en pointillés, fermés en haut et en bas par un filet plein. Chaque volet explique une chose avec un seul petit dessin au trait, qui exécute ce que la chose fait. L'ensemble est calme, lisible, concret ; la couleur et le mouvement ne servent qu'à désigner la pièce qui agit.\n\nCe monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre tout le site : la page d'accueil et une page par produit, en anglais à la racine et en français sous `fr/`, avec une seule feuille de style, `style.css`.",
     "keyCharacteristics": [
       "Papier bleu pâle, une seule encre bleu nuit, Onest.",
       "Volets soudés en une feuille, jamais des cartes flottantes.",
@@ -175,7 +175,7 @@
       "**Do** expliquer une chose par un dessin au trait qui exécute ce qu'elle fait.",
       "**Do** faire commencer et finir chaque pièce animée dans sa pose de repos, sur l'horloge commune de 18s, décalée par `--n`.",
       "**Do** garder la commande de pause, et montrer les poses de repos en mouvement réduit.",
-      "**Do** reporter chaque modification de dessin dans les deux fichiers HTML.",
+      "**Do** reporter chaque modification de dessin dans toutes les pages qui le montrent, dans les deux langues.",
       "**Do** garder le site en HTML et CSS statiques, sans étape de build."
     ],
     "donts": [
@@ -183,12 +183,12 @@
       "**Don't** numéroter ni classer les produits.",
       "**Don't** transformer les volets en cartes avec ombres, badges ou étiquettes.",
       "**Don't** remplacer les dessins par des captures d'écran ou des icônes de catalogue.",
-      "**Don't** reprendre les valeurs de `style.css` : elles appartiennent à l'ancien monde."
+      "**Don't** utiliser la police à chasse fixe ailleurs que pour des commandes ou du code."
     ]
   },
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "edabca4e4722f20488d94a68d898fa739e6c62015cc3b54b39b332ecf6e843fa"
+    "digest": "77f77652040b9d936cdf94b06abce300df0d249b90391159ba9f5b2ad0f5d574"
   }
 }

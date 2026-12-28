@@ -9,6 +9,12 @@ colors:
   fold: "#7f8fae"
   move: "#e5492a"
 typography:
+  product-name:
+    fontFamily: "Onest, sans-serif"
+    fontSize: "clamp(2rem, 4.7vw, 4.25rem)"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "-0.035em"
   display:
     fontFamily: "Onest, sans-serif"
     fontSize: "clamp(2.25rem, 3.2vw, 2.875rem)"
@@ -42,6 +48,16 @@ typography:
     fontSize: "1.0625rem"
     fontWeight: 600
     lineHeight: 1.45
+  brand:
+    fontFamily: "Onest, sans-serif"
+    fontSize: "1.625rem"
+    fontWeight: 700
+    letterSpacing: "-0.03em"
+  code:
+    fontFamily: "ui-monospace, Cascadia Mono, Menlo, Consolas, monospace"
+    fontSize: "0.9375rem"
+    fontWeight: 400
+    lineHeight: 1.55
 rounded:
   sm: "4px"
 spacing:
@@ -84,7 +100,7 @@ components:
 
 La page est une notice illustrée ouverte à plat : des volets inégaux séparés par des plis en pointillés, fermés en haut et en bas par un filet plein. Chaque volet explique une chose avec un seul petit dessin au trait, qui exécute ce que la chose fait. L'ensemble est calme, lisible, concret ; la couleur et le mouvement ne servent qu'à désigner la pièce qui agit.
 
-Ce monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre uniquement la page d'accueil (`index.html`, `fr/index.html`, `home.css`). **Ce document ne décrit pas** `gam8.html`, `servelink.html`, `cre8call.html`, `planeswalkerhub.html` ni `style.css` : ces pages portent encore l'ancien monde et attendent leur refonte. Leurs valeurs ne font pas partie du système.
+Ce monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre tout le site : la page d'accueil et une page par produit, en anglais à la racine et en français sous `fr/`, avec une seule feuille de style, `style.css`.
 
 **Key Characteristics:**
 - Papier bleu pâle, une seule encre bleu nuit, Onest.
@@ -122,12 +138,15 @@ Une palette à deux voix, papier et encre, plus un signal de mouvement.
 Une seule famille, géométrique et ouverte : la hiérarchie vient de la taille et de la graisse.
 
 ### Hierarchy
+- **Product name** (700, clamp(2rem, 4.7vw, 4.25rem), 1, -0.035em ; 10.4vw sous 1080px) : le titre d'une page produit, et rien d'autre.
 - **Display** (700, clamp(2.25rem, 3.2vw, 2.875rem), 1.1, -0.03em) : le nom, les titres « Work » et « Contact ».
 - **Headline** (700, clamp(2rem, 3vw, 2.625rem), 1.1, -0.02em) : titres des grands volets.
 - **Title** (700, 1.4375rem, 1.1, -0.02em) : titres des autres volets.
 - **Lead** (400, 1.25rem, 1.45, 27em maximum) : texte des grands volets produit ; le grand volet métier descend à 1.1875rem.
 - **Body** (400, 1.0625rem, 1.45) : texte courant ; les descriptions de poste sont limitées à 36em.
 - **Label** (600, taille du corps) : navigation, rôles, appels de lien. Les dates utilisent des chiffres tabulaires.
+
+Le nom de marque dans l'en-tête des pages produit est en 700, 1.625rem. La police à chasse fixe du système est réservée aux commandes et au code (0.9375rem ; commandes en 600). La mention légale sous une feuille est en 1rem.
 
 L'adresse de contact a sa propre taille (600, clamp(1.375rem, 3vw, 2.125rem)). Les titres sont équilibrés (`text-wrap: balance`). Le texte à l'intérieur d'un dessin est en 600, 17px.
 
@@ -137,8 +156,10 @@ Chaque feuille est une grille de 24 colonnes, en retrait de la marge latérale `
 
 L'expérience suit sur une seconde feuille de même construction, à égalité avec les produits. Les grandes séparations sont de 96px (72px sous 680px). Le dos est une grille `1fr minmax(0, 420px)` à fond perdu.
 
+Une **page produit** est une seule feuille pliée une fois : l'usage à gauche, la fabrication à droite sur papier éclairé. Les deux moitiés partagent trois rangées (titre, dessin, faits) par `subgrid`, pour que les dessins restent à la même hauteur. Les commandes ou le code passent dans une bande sous le pli, sur toute la largeur. Suivent la liste des autres produits, sans ordre, puis le dos.
+
 - **1299px et moins** : le menu passe sous le nom.
-- **1080px et moins** : les volets se réorganisent sur une, deux ou trois colonnes.
+- **1080px et moins** : les volets se réorganisent sur une, deux ou trois colonnes ; les deux moitiés d'une page produit s'empilent.
 - **680px et moins** : les feuilles deviennent une colonne de volets, avec des dessins à hauteur fixe ; le dos passe sur une colonne.
 
 ## Elevation & Depth
@@ -151,7 +172,7 @@ Aucune ombre portée et aucune élévation : tout est imprimé sur le même plan
 
 ## Shapes
 
-La mise en page est à angles droits : volets, feuilles et dos n'ont aucun arrondi. Seule la case de pause est arrondie (4px). Les limites sont des lignes : filet plein de 3px en haut et en bas d'une feuille, pointillé de 2px entre les volets.
+La mise en page est à angles droits : volets, feuilles et dos n'ont aucun arrondi. Seuls la case de pause et les blocs de code sont arrondis (4px). Les limites sont des lignes : filet plein de 3px en haut et en bas d'une feuille, pointillé de 2px entre les volets.
 
 Les dessins ont leur propre grammaire : trait de 2.5px à bouts et jointures ronds, 1.25px pour le détail, épaisseur indépendante de l'échelle, objets aux coins légèrement arrondis, trajets en points espacés.
 
@@ -165,6 +186,11 @@ Une case de notice : titre, une phrase, un appel de lien, puis le dessin.
 - **Focus :** contour encre de 3px à l'intérieur du volet (retrait de -7px).
 - **Volet métier :** non cliquable, avec rôle en 600 et dates sous le titre.
 
+### Recto verso (page produit)
+- **Moitié :** titre, phrase d'introduction, liens, dessin de 270px, puis quatre faits sur deux colonnes.
+- **Dessins :** à gauche celui de l'accueil, pour reconnaître le produit ; à droite un dessin propre à la fabrication. Celui de gauche joue en premier (`--n:0`), celui de droite prend le relais (`--n:4.6`).
+- **Bande :** titre à gauche, commandes ou bloc de code à droite.
+
 ### Liens
 - **Appel de volet :** 600, souligné 2px à 0.2em, sans retour à la ligne.
 - **Navigation :** 600, sans soulignement au repos, souligné au survol ; marge interne 6px 0.
@@ -177,7 +203,7 @@ Case native restylée (20px, bordure encre de 2px, rayon 4px), pleine quand coch
 Le pied de page inverse la feuille : fond encre, texte et trait en papier ciel, titre, adresse en grand, liens, et un dessin de notice repliée dont le dernier volet est corail.
 
 ### Dessins animés (composant signature)
-SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.hot`. Ils sont recopiés dans les deux fichiers HTML : **toute modification se fait dans `index.html` et dans `fr/index.html`.**
+SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.hot`. Ils sont recopiés dans chaque page qui les montre : **un dessin de produit se modifie dans `index.html`, dans la page du produit, et dans les deux mêmes pages sous `fr/`.**
 
 ## Do's and Don'ts
 
@@ -185,7 +211,7 @@ SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.h
 - **Do** expliquer une chose par un dessin au trait qui exécute ce qu'elle fait.
 - **Do** faire commencer et finir chaque pièce animée dans sa pose de repos, sur l'horloge commune de 18s, décalée par `--n`.
 - **Do** garder la commande de pause, et montrer les poses de repos en mouvement réduit.
-- **Do** reporter chaque modification de dessin dans les deux fichiers HTML.
+- **Do** reporter chaque modification de dessin dans toutes les pages qui le montrent, dans les deux langues.
 - **Do** garder le site en HTML et CSS statiques, sans étape de build.
 
 ### Don't:
@@ -193,4 +219,4 @@ SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.h
 - **Don't** numéroter ni classer les produits.
 - **Don't** transformer les volets en cartes avec ombres, badges ou étiquettes.
 - **Don't** remplacer les dessins par des captures d'écran ou des icônes de catalogue.
-- **Don't** reprendre les valeurs de `style.css` : elles appartiennent à l'ancien monde.
+- **Don't** utiliser la police à chasse fixe ailleurs que pour des commandes ou du code.
