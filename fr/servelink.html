@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServeLink · Florian Tranier</title>
+  <meta name="description" content="Partage n’importe quel dossier en HTTP, protégé par une clé d’API." />
+  <meta name="author" content="Florian Tranier" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#dce8f2" />
+  <link rel="canonical" href="https://florian.tranier.dev/fr/servelink.html" />
+  <link rel="alternate" hreflang="en" href="https://florian.tranier.dev/servelink.html" />
+  <link rel="alternate" hreflang="fr" href="https://florian.tranier.dev/fr/servelink.html" />
+  <link rel="alternate" hreflang="x-default" href="https://florian.tranier.dev/servelink.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://florian.tranier.dev/fr/servelink.html" />
+  <meta property="og:title" content="ServeLink · Florian Tranier" />
+  <meta property="og:description" content="Partage n’importe quel dossier en HTTP, protégé par une clé d’API." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/23231506?v=4" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@flotranier" />
+  <meta name="twitter:title" content="ServeLink · Florian Tranier" />
+  <meta name="twitter:description" content="Partage n’importe quel dossier en HTTP, protégé par une clé d’API." />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "ServeLink",
+  "description": "Partage n’importe quel dossier en HTTP, protégé par une clé d’API.",
+  "url": "https://florian.tranier.dev/fr/servelink.html",
+  "inLanguage": "fr",
+  "author": {
+    "@type": "Person",
+    "name": "Florian Tranier",
+    "url": "https://florian.tranier.dev/"
+  },
+  "codeRepository": "https://github.com/FlorianTranier/servelink",
+  "programmingLanguage": "Go"
+}
+  </script>
+
+  <link rel="preload" href="../assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html">Florian Tranier</a>
+  <nav aria-label="Principale">
+    <a href="index.html#products">Tous les produits</a>
+    <a href="index.html#work">Métier</a>
+    <a href="#contact">Contact</a>
+    <a href="../servelink.html" lang="en" hreflang="en">English</a>
+    <label class="still"><input type="checkbox" id="still" />Figer les dessins</label>
+  </nav>
+</header>
+
+<main>
+<div class="sheet leaf">
+
+  <section class="half use">
+    <div>
+      <h1>ServeLink</h1>
+      <p class="lead">Partage n’importe quel dossier en HTTP, protégé par une clé d’API.</p>
+      <ul class="links">
+        <li><a href="https://github.com/FlorianTranier/servelink">Code sur GitHub</a></li>
+        <li><a href="https://hub.docker.com/r/blanymon/servelink">Image sur Docker Hub</a></li>
+      </ul>
+    </div>
+    <svg class="draw" viewBox="0 0 240 110" style="--n:0" aria-hidden="true" focusable="false">
+<path d="M8 94V24h26l8 10h38v60z"/><rect class="thin" x="20" y="16" width="46" height="56"/>
+<rect x="154" y="16" width="80" height="62" rx="5"/><path d="M194 78v18M178 96h32"/><path class="none dash" d="M94 48h52"/>
+<g class="hot sent go-anim"><path d="M180 28h19l9 9v30h-28z"/><path class="thin" d="M199 28v9h9M186 46h16M186 53h16M186 60h10"/></g>
+<path d="M8 94l7-48h76l-9 48z"/>
+<path class="none" d="M111 50V38a9 9 0 0 1 18 0v4"/><rect x="104" y="48" width="32" height="26" rx="4"/><circle class="none" cx="120" cy="97" r="7"/><path d="M120 90V60M120 80h6M120 85h4"/>
+</svg>
+    <div class="facts">
+      <h2 class="sr">Comment s’en servir</h2>
+      <div>
+        <h3>Montez un dossier</h3>
+        <p>Donnez au conteneur n’importe quel répertoire comme volume.</p>
+      </div>
+      <div>
+        <h3>Listez-le</h3>
+        <p><code>/dir</code> renvoie l’arborescence en JSON, sur autant de niveaux que demandé.</p>
+      </div>
+      <div>
+        <h3>Récupérez un fichier</h3>
+        <p><code>/file</code> ouvre un fichier, <code>/file/download</code> l’enregistre.</p>
+      </div>
+      <div>
+        <h3>Gardez-le fermé</h3>
+        <p>Chaque requête a besoin de la clé. Placez un reverse proxy devant avant de l’ouvrir sur internet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="half made">
+    <div>
+      <h2>Comment c’est fait</h2>
+      <p class="lead">Un petit programme Go, et rien autour.</p>
+    </div>
+    <svg class="draw" viewBox="0 0 560 214" style="--n:4.6" aria-hidden="true" focusable="false">
+<path class="none dash" d="M10 107h150"/><rect x="170" y="14" width="210" height="186" rx="8"/><path class="thin" d="M190 14v-8h34v8M326 14v-8h34v8"/><rect x="238" y="70" width="104" height="74" rx="6"/><path class="none" d="M270 92l-14 15 14 15M310 92l14 15-14 15M296 88l-12 38"/>
+<path d="M160 74h22v66h-22z"/><path class="none" d="M171 100a6 6 0 1 0 .1 0zM171 112v12"/><path class="none dash" d="M388 107h40"/><path d="M436 152V62h32l10 12h70v78z"/><path class="thin" d="M452 94h76M452 112h76M452 130h44"/>
+<circle class="hot solid travel go-anim" r="7" style="offset-path:path('M12 107H424')"/>
+</svg>
+    <div class="facts">
+      <div>
+        <h3>Un seul binaire</h3>
+        <p>Écrit en Go avec le framework Gin, compilé en un fichier.</p>
+      </div>
+      <div>
+        <h3>Une image vide</h3>
+        <p>L’image Docker part de <code>scratch</code> : elle contient le programme et rien d’autre.</p>
+      </div>
+      <div>
+        <h3>Des dossiers en parallèle</h3>
+        <p>Les sous-dossiers sont lus en même temps, chacun dans sa goroutine.</p>
+      </div>
+      <div>
+        <h3>Un contrôle à l’entrée</h3>
+        <p>La clé est comparée avant toute route. Sans elle, la réponse est 401.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>Essayez</h2>
+    <div>
+      <pre tabindex="0" aria-label="Essayez"><code>docker run -d -p 8080:8080 \
+  -v /chemin/du/dossier:/app/mnt \
+  -e SUPER_SECRET_KEY=votre-cle \
+  blanymon/servelink
+
+curl -H "x-api-key: votre-cle" \
+  localhost:8080/dir</code></pre>
+    </div>
+  </section>
+
+</div>
+
+<h2 class="work-title">Les autres produits</h2>
+<ul class="others">
+    <li><a href="planeswalkerhub.html">PlaneswalkerHub</a><p>Cherchez toutes les cartes Magic, montez vos decks, suivez votre collection et vos parties.</p></li>
+    <li><a href="jonction.html">Jonction</a><p>Trouve le point de rendez-vous le plus juste pour un groupe, dans dix villes françaises.</p></li>
+    <li><a href="yauviz.html">Yauviz</a><p>Le son d’une vidéo YouTube, sans la vidéo, dessiné en direct.</p></li>
+    <li><a href="cre8call.html">Cre8Call</a><p>Ouvre un salon vocal Discord quand vous entrez, et l’efface quand tout le monde est parti.</p></li>
+    <li><a href="gam8.html">Gam8</a><p>Un bot Discord qui trouve des équipiers, pour quatre jeux à la fois au maximum.</p></li>
+    <li><a href="planeswalkerhub-tracker.html">PlaneswalkerHub Tracker</a><p>Note les parties de Commander et les taux de victoire dans Discord.</p></li>
+</ul>
+</main>
+
+<footer class="back" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:florian@tranier.dev">florian@tranier.dev</a>
+    <ul>
+      <li><a href="https://github.com/FlorianTranier">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/florian-tranier-89967611b/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <svg class="draw" viewBox="0 0 240 120" style="--n:5" aria-hidden="true" focusable="false">
+<path d="M10 14l50 14v84L10 98zM60 28l50-14v84l-50 14zM110 14l50 14v84l-50-14z"/><path class="thin" d="M20 34l28 8M20 46l28 8M72 42l26-7M72 54l26-7M72 66l18-5"/><circle class="thin" cx="135" cy="52" r="9"/><path class="thin" d="M120 78l30 8"/>
+<g class="hot flap go-anim"><path d="M160 28l50-14v84l-50 14z"/><path class="thin" d="M172 46l26-7M172 60l26-7M172 74l18-5"/></g>
+</svg>
+</footer>
+
+</body>
+</html>

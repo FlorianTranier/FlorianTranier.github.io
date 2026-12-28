@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlaneswalkerHub Tracker · Florian Tranier</title>
+  <meta name="description" content="Logs Commander games in Discord and keeps everyone’s win rate." />
+  <meta name="author" content="Florian Tranier" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#dce8f2" />
+  <link rel="canonical" href="https://florian.tranier.dev/planeswalkerhub-tracker.html" />
+  <link rel="alternate" hreflang="en" href="https://florian.tranier.dev/planeswalkerhub-tracker.html" />
+  <link rel="alternate" hreflang="fr" href="https://florian.tranier.dev/fr/planeswalkerhub-tracker.html" />
+  <link rel="alternate" hreflang="x-default" href="https://florian.tranier.dev/planeswalkerhub-tracker.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://florian.tranier.dev/planeswalkerhub-tracker.html" />
+  <meta property="og:title" content="PlaneswalkerHub Tracker · Florian Tranier" />
+  <meta property="og:description" content="Logs Commander games in Discord and keeps everyone’s win rate." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/23231506?v=4" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@flotranier" />
+  <meta name="twitter:title" content="PlaneswalkerHub Tracker · Florian Tranier" />
+  <meta name="twitter:description" content="Logs Commander games in Discord and keeps everyone’s win rate." />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "PlaneswalkerHub Tracker",
+  "description": "Logs Commander games in Discord and keeps everyone’s win rate.",
+  "url": "https://florian.tranier.dev/planeswalkerhub-tracker.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Florian Tranier",
+    "url": "https://florian.tranier.dev/"
+  },
+  "codeRepository": "https://github.com/FlorianTranier/planeswalkerhub-tracker-bot",
+  "programmingLanguage": "JavaScript"
+}
+  </script>
+
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html">Florian Tranier</a>
+  <nav aria-label="Main">
+    <a href="index.html#products">All products</a>
+    <a href="index.html#work">Work</a>
+    <a href="#contact">Contact</a>
+    <a href="fr/planeswalkerhub-tracker.html" lang="fr" hreflang="fr">Français</a>
+    <label class="still"><input type="checkbox" id="still" />Pause drawings</label>
+  </nav>
+</header>
+
+<main>
+<div class="sheet leaf">
+
+  <section class="half use">
+    <div>
+      <h1>PlaneswalkerHub Tracker</h1>
+      <p class="lead">Logs Commander games in Discord and keeps everyone’s win rate.</p>
+      <ul class="links">
+        <li><a href="https://planeswalkerhub.com/discord-tools">Add it from PlaneswalkerHub</a></li>
+        <li><a href="https://github.com/FlorianTranier/planeswalkerhub-tracker-bot">Source on GitHub</a></li>
+      </ul>
+    </div>
+    <svg class="draw" viewBox="0 0 240 110" style="--n:0" aria-hidden="true" focusable="false">
+<rect x="22" y="10" width="196" height="96" rx="6"/><path d="M52 4v12M86 4v12M120 4v12M154 4v12M188 4v12"/><path class="thin" d="M62 16v90M22 38h196M22 61h196M22 84h196"/>
+<path d="M34 32l-1-9 5 4 4-6 4 6 5-4-1 9z"/><circle cx="42" cy="49.500" r="6"/><path d="M42 66l7 12H35z"/><rect x="36" y="89" width="12" height="12" rx="2"/>
+<path d="M78 19v16"/><path d="M91 19v16"/><path d="M104 19v16"/><path d="M117 19v16"/><path d="M78 41.5v16"/><path d="M91 41.5v16"/><path d="M104 41.5v16"/><path d="M78 64.5v16"/><path d="M91 64.5v16"/><path d="M104 64.5v16"/><path d="M117 64.5v16"/><path d="M78 87v16"/><path d="M91 87v16"/><path d="M72 80l51-15"/>
+<path class="hot none strike go-anim" d="M72 34.500l51-15"/>
+</svg>
+    <div class="facts">
+      <h2 class="sr">How to use it</h2>
+      <div>
+        <h3>Record the game</h3>
+        <p>Up to five players, their commanders and their finishing order. Guests count too.</p>
+      </div>
+      <div>
+        <h3>Look at a player</h3>
+        <p>Win rate and average place, for tables of three, four or five.</p>
+      </div>
+      <div>
+        <h3>Look at a commander</h3>
+        <p>See which ones win most in your group.</p>
+      </div>
+      <div>
+        <h3>Settle an argument</h3>
+        <p>Compare two players head to head, or go back through the history.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="half made">
+    <div>
+      <h2>How it is built</h2>
+      <p class="lead">A Discord bot on top of a database and a card index.</p>
+    </div>
+    <svg class="draw" viewBox="0 0 560 214" style="--n:4.6" aria-hidden="true" focusable="false">
+<rect x="6" y="14" width="270" height="38" rx="6"/><text x="20" y="39">/register atr</text><path d="M137 24v18"/><rect x="6" y="62" width="270" height="140" rx="6"/><g class="thin"><path d="M22 86h110M22 118h150M22 150h90M22 182h130"/><path d="M236 78h20v16h-20zM236 110h20v16h-20zM236 142h20v16h-20zM236 174h20v16h-20z"/></g><rect class="hot none pick go-anim" x="12" y="134" width="258" height="32" rx="5"/><path class="none dash" d="M286 107h60"/>
+<rect x="436" y="8" width="112" height="56" rx="5"/><path class="thin" d="M436 26h112M436 45h112M474 8v56"/><rect x="356" y="79" width="112" height="56" rx="5"/><path class="thin" d="M356 97h112M356 116h112M394 79v56"/><rect x="436" y="150" width="112" height="56" rx="5"/><path class="thin" d="M436 168h112M436 187h112M474 150v56"/>
+</svg>
+    <div class="facts">
+      <div>
+        <h3>Names that complete</h3>
+        <p>Meilisearch suggests commanders as you type, so nobody has to spell “Atraxa, Praetors’ Voice”.</p>
+      </div>
+      <div>
+        <h3>Each server apart</h3>
+        <p>Games are kept in Supabase, and a Discord server only ever sees its own.</p>
+      </div>
+      <div>
+        <h3>Every place counts</h3>
+        <p>The bot stores the finishing order, from first to fifth, not just the winner.</p>
+      </div>
+      <div>
+        <h3>Shipped on push</h3>
+        <p>GitHub Actions registers the commands with Discord and publishes the Docker image.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>Commands</h2>
+    <div>
+      <dl class="commands">
+        <dt><code>/register</code></dt><dd>Record a finished game</dd>
+        <dt><code>/stats player</code></dt><dd>A player’s results</dd>
+        <dt><code>/stats commander</code></dt><dd>A commander’s results</dd>
+        <dt><code>/h2h</code></dt><dd>Two players, head to head</dd>
+        <dt><code>/history</code></dt><dd>Browse past games</dd>
+      </dl>
+    </div>
+  </section>
+
+</div>
+
+<h2 class="work-title">Other products</h2>
+<ul class="others">
+    <li><a href="planeswalkerhub.html">PlaneswalkerHub</a><p>Search every Magic card, build decks, track your collection and your games.</p></li>
+    <li><a href="jonction.html">Jonction</a><p>Finds the fairest place for a group to meet, in ten French cities.</p></li>
+    <li><a href="yauviz.html">Yauviz</a><p>A YouTube video’s sound, without the video, drawn live.</p></li>
+    <li><a href="cre8call.html">Cre8Call</a><p>Opens a Discord voice room when you walk in, and clears it once everyone has left.</p></li>
+    <li><a href="gam8.html">Gam8</a><p>A Discord bot that finds teammates for up to four games at once.</p></li>
+    <li><a href="servelink.html">ServeLink</a><p>Shares any folder over HTTP, behind an API key.</p></li>
+</ul>
+</main>
+
+<footer class="back" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:florian@tranier.dev">florian@tranier.dev</a>
+    <ul>
+      <li><a href="https://github.com/FlorianTranier">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/florian-tranier-89967611b/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <svg class="draw" viewBox="0 0 240 120" style="--n:5" aria-hidden="true" focusable="false">
+<path d="M10 14l50 14v84L10 98zM60 28l50-14v84l-50 14zM110 14l50 14v84l-50-14z"/><path class="thin" d="M20 34l28 8M20 46l28 8M72 42l26-7M72 54l26-7M72 66l18-5"/><circle class="thin" cx="135" cy="52" r="9"/><path class="thin" d="M120 78l30 8"/>
+<g class="hot flap go-anim"><path d="M160 28l50-14v84l-50 14z"/><path class="thin" d="M172 46l26-7M172 60l26-7M172 74l18-5"/></g>
+</svg>
+</footer>
+
+</body>
+</html>

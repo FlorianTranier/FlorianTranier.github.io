@@ -3,183 +3,166 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlaneswalkerHub Tracker — MTG Commander Discord Bot · Florian Tranier</title>
-  <meta name="description" content="PlaneswalkerHub Tracker is a Discord bot for Magic: The Gathering Commander communities. Track games, win rates, commander stats and head-to-head matchups — powered by Supabase and MeiliSearch." />
+  <title>PlaneswalkerHub · Florian Tranier</title>
+  <meta name="description" content="Every Magic card, your decks, your collection and your games, in one place." />
   <meta name="author" content="Florian Tranier" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#dce8f2" />
   <link rel="canonical" href="https://florian.tranier.dev/planeswalkerhub.html" />
+  <link rel="alternate" hreflang="en" href="https://florian.tranier.dev/planeswalkerhub.html" />
+  <link rel="alternate" hreflang="fr" href="https://florian.tranier.dev/fr/planeswalkerhub.html" />
+  <link rel="alternate" hreflang="x-default" href="https://florian.tranier.dev/planeswalkerhub.html" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://florian.tranier.dev/planeswalkerhub.html" />
-  <meta property="og:title" content="PlaneswalkerHub Tracker — MTG Commander Discord Bot · Florian Tranier" />
-  <meta property="og:description" content="A Discord bot for Magic: The Gathering Commander communities. Track games, win rates, commander stats and head-to-head matchups — powered by Supabase and MeiliSearch." />
+  <meta property="og:title" content="PlaneswalkerHub · Florian Tranier" />
+  <meta property="og:description" content="Every Magic card, your decks, your collection and your games, in one place." />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/23231506?v=4" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@flotranier" />
-  <meta name="twitter:title" content="PlaneswalkerHub Tracker — MTG Commander Discord Bot · Florian Tranier" />
-  <meta name="twitter:description" content="Track Magic: The Gathering Commander games, win rates and head-to-head matchups directly in Discord." />
+  <meta name="twitter:title" content="PlaneswalkerHub · Florian Tranier" />
+  <meta name="twitter:description" content="Every Magic card, your decks, your collection and your games, in one place." />
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareSourceCode",
-    "name": "PlaneswalkerHub Tracker Bot",
-    "description": "A Discord bot for tracking Magic: The Gathering Commander games, player statistics, commander performance and head-to-head matchups per Discord server.",
-    "url": "https://florian.tranier.dev/planeswalkerhub.html",
-    "codeRepository": "https://github.com/FlorianTranier/planeswalkerhub-tracker-bot",
-    "programmingLanguage": "JavaScript",
-    "author": { "@type": "Person", "name": "Florian Tranier", "url": "https://florian.tranier.dev/" }
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PlaneswalkerHub",
+  "description": "Every Magic card, your decks, your collection and your games, in one place.",
+  "url": "https://florian.tranier.dev/planeswalkerhub.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Florian Tranier",
+    "url": "https://florian.tranier.dev/"
+  },
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Web",
+  "sameAs": "https://planeswalkerhub.com"
+}
   </script>
 
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <span class="nav-logo">Florian<span> </span>Tranier</span>
-    <div class="nav-links">
-      <a href="index.html">Projects</a>
-      <a href="https://github.com/FlorianTranier" target="_blank" rel="noopener">GitHub</a>
+<header class="top">
+  <a class="brand" href="index.html">Florian Tranier</a>
+  <nav aria-label="Main">
+    <a href="index.html#products">All products</a>
+    <a href="index.html#work">Work</a>
+    <a href="#contact">Contact</a>
+    <a href="fr/planeswalkerhub.html" lang="fr" hreflang="fr">Français</a>
+    <label class="still"><input type="checkbox" id="still" />Pause drawings</label>
+  </nav>
+</header>
+
+<main>
+<div class="sheet leaf">
+
+  <section class="half use">
+    <div>
+      <h1>PlaneswalkerHub</h1>
+      <p class="lead">Every Magic card, your decks, your collection and your games, in one place.</p>
+      <ul class="links">
+        <li><a href="https://planeswalkerhub.com">Open planeswalkerhub.com</a></li>
+      </ul>
     </div>
-  </div>
-</nav>
-
-<div class="project-page">
-
-  <a class="back-link" href="index.html">
-    <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-    Back to projects
-  </a>
-
-  <div class="project-header">
-    <div class="project-icon" style="background:rgba(255,101,132,0.12)">🃏</div>
-    <div class="project-header-info">
-      <h1>PlaneswalkerHub Tracker</h1>
-      <p>MTG Commander game tracker and stats bot for Discord</p>
-      <div class="project-header-badges">
-        <span class="tag lang" style="color:#f1e05a">JavaScript</span>
-        <span class="tag">Discord.js v14</span>
-        <span class="tag">Supabase</span>
-        <span class="tag">MeiliSearch</span>
-        <span class="tag">Docker</span>
+    <svg class="draw" viewBox="0 0 480 338" style="--n:0" aria-hidden="true" focusable="false">
+<rect x="100" y="8" width="280" height="40" rx="6"/><circle class="none" cx="122" cy="27" r="7"/><path d="M127 32l6 6"/><text x="146" y="34">t:dragon mv&lt;=4</text>
+<g transform="translate(0 20)"><g transform="rotate(-26 240 470)"><rect x="188" y="110" width="104" height="146" rx="8"/><rect class="thin" x="196" y="118" width="88" height="14" rx="4"/><rect class="thin" x="196" y="138" width="88" height="56" rx="2"/><path class="thin" d="M240 148l14 18h-7l11 14h-36l11-14h-7z"/><path class="thin" d="M240 180v9"/><path class="thin" d="M200 208h80M200 220h80M200 232h52"/></g>
+<g transform="rotate(26 240 470)"><rect x="188" y="110" width="104" height="146" rx="8"/><rect class="thin" x="196" y="118" width="88" height="14" rx="4"/><rect class="thin" x="196" y="138" width="88" height="56" rx="2"/><path class="thin" d="M202 190l20-28 10 13 13-22 33 37"/><path class="thin" d="M222 162l-4 12 6-3 4 5"/><path class="thin" d="M200 208h80M200 220h80M200 232h52"/></g>
+<g class="hot found go-anim"><g transform="rotate(0 240 470)"><rect x="188" y="110" width="104" height="146" rx="8"/><rect class="thin" x="196" y="118" width="88" height="14" rx="4"/><rect class="thin" x="196" y="138" width="88" height="56" rx="2"/><path class="thin" d="M241 146c2 10 15 15 15 27 0 9-7 15-16 15s-16-6-16-15c0-7 5-9 7-16 4 3 5 5 6 8 3-5 5-11 4-19z"/><path class="thin" d="M240 188c-5 0-7-4-7-8 0-4 4-6 7-10 3 4 7 6 7 10 0 4-2 8-7 8z"/><path class="thin" d="M200 208h80M200 220h80M200 232h52"/></g></g>
+<g transform="rotate(-13 240 470)"><rect x="188" y="110" width="104" height="146" rx="8"/><rect class="thin" x="196" y="118" width="88" height="14" rx="4"/><rect class="thin" x="196" y="138" width="88" height="56" rx="2"/><path class="thin" d="M240 147c9 13 14 18 14 25a14 14 0 0 1-28 0c0-7 5-12 14-25z"/><path class="thin" d="M233 173a7 7 0 0 0 7 7"/><path class="thin" d="M200 208h80M200 220h80M200 232h52"/></g>
+<g transform="rotate(13 240 470)"><rect x="188" y="110" width="104" height="146" rx="8"/><rect class="thin" x="196" y="118" width="88" height="14" rx="4"/><rect class="thin" x="196" y="138" width="88" height="56" rx="2"/><circle class="thin" cx="240" cy="166" r="9"/><path class="thin" d="M240 148v4M240 180v4M222 166h4M254 166h4M227 153l3 3M250 176l3 3M253 153l-3 3M230 176l-3 3"/><path class="thin" d="M200 208h80M200 220h80M200 232h52"/></g></g>
+</svg>
+    <div class="facts">
+      <h2 class="sr">How to use it</h2>
+      <div>
+        <h3>Find a card</h3>
+        <p>Search every printed card by name, type, rules text, colour or mana value, with the syntax Scryfall players already know.</p>
       </div>
-    </div>
-    <div class="project-header-actions">
-      <a class="btn btn-primary" href="https://planeswalkerhub.com" target="_blank" rel="noopener">
-        planeswalkerhub.com
-      </a>
-      <a class="btn btn-ghost" href="https://github.com/FlorianTranier/planeswalkerhub-tracker-bot" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 6.1 18 6.4 18 6.4c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        Source
-      </a>
-    </div>
-  </div>
-
-  <!-- Overview -->
-  <div class="prose-section">
-    <h2>Overview</h2>
-    <p>
-      PlaneswalkerHub Tracker is the Discord bot powering the competitive side of <a href="https://planeswalkerhub.com" target="_blank" rel="noopener" style="color:var(--accent)">planeswalkerhub.com</a> — a community hub for Magic: The Gathering Commander players. It brings structured game logging and analytics directly into Discord, where MTG groups already hang out.
-    </p>
-    <p>
-      Players register completed Commander games with up to 5 participants, choosing their commanders via MeiliSearch-powered autocomplete. The bot tracks win rates, average positions, commander performance, and head-to-head matchups — all scoped per Discord server so each community has its own private leaderboard.
-    </p>
-  </div>
-
-  <!-- Use Cases -->
-  <div class="prose-section">
-    <h2>Use Cases</h2>
-    <div class="use-case-grid">
-      <div class="use-case-card">
-        <div class="uc-icon">📊</div>
-        <h3>Track your meta</h3>
-        <p>See which commanders dominate your local playgroup and who has the best win rate.</p>
+      <div>
+        <h3>Build the deck</h3>
+        <p>Sort cards into categories, watch the mana curve and the draw odds, import from Moxfield or MTGA, then playtest a hand.</p>
       </div>
-      <div class="use-case-card">
-        <div class="uc-icon">⚔️</div>
-        <h3>Head-to-head</h3>
-        <p>Compare two players' performance directly against each other across all recorded games.</p>
+      <div>
+        <h3>Track what you own</h3>
+        <p>Copies, printings and foils, with prices updated daily and your progress on each set.</p>
       </div>
-      <div class="use-case-card">
-        <div class="uc-icon">📜</div>
-        <h3>Game history</h3>
-        <p>Browse past games with pagination — filter by player or guest to review specific histories.</p>
-      </div>
-      <div class="use-case-card">
-        <div class="uc-icon">🏆</div>
-        <h3>Competitive leagues</h3>
-        <p>Maintain an ongoing record across seasons; position-based ranking supports pods of 3 to 5.</p>
+      <div>
+        <h3>Take it to the table</h3>
+        <p>Log your group’s games and follow win rates, or run a live life counter in a Discord call.</p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Commands -->
-  <div class="prose-section">
-    <h2>Commands</h2>
-    <ul class="feature-list">
-      <li><strong>/register</strong> — log a finished Commander game with up to 5 players and their commanders (autocomplete powered by MeiliSearch)</li>
-      <li><strong>/stats player</strong> — view win rates, average finishing position, and breakdown by pod size (3p/4p/5p)</li>
-      <li><strong>/stats commander</strong> — see how each commander performs across all logged games</li>
-      <li><strong>/h2h @player1 @player2</strong> — paginated head-to-head matchup comparison between two players</li>
-      <li><strong>/history</strong> — browse recent games with optional filters by player or guest name</li>
-      <li><strong>/ping</strong> — health check to verify the bot is online</li>
-    </ul>
-  </div>
-
-  <!-- Architecture -->
-  <div class="prose-section">
-    <h2>Architecture</h2>
-    <ul class="feature-list">
-      <li>All game data stored in <strong>Supabase</strong> (Postgres) with server-scoped isolation — each Discord guild sees only its own data</li>
-      <li>Commander card search powered by <strong>MeiliSearch</strong> for instant, typo-tolerant autocomplete in slash command options</li>
-      <li>Position-based results stored per game (1st through 5th) to support flexible stat queries</li>
-      <li>Guest player support alongside Discord user tagging — non-Discord friends can be tracked by name</li>
-      <li>Containerised with Docker for reproducible deployment; CI/CD via GitHub Actions</li>
-    </ul>
-  </div>
-
-  <!-- Tech Stack -->
-  <div class="prose-section">
-    <h2>Tech Stack</h2>
-    <div class="tech-grid">
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-        JavaScript (ESM)
+  <section class="half made">
+    <div>
+      <h2>How it is built</h2>
+      <p class="lead">A website, a search index and a realtime game server, built and run by one person.</p>
+    </div>
+    <svg class="draw" viewBox="0 0 560 214" style="--n:4.6" aria-hidden="true" focusable="false">
+<rect x="6" y="24" width="196" height="150" rx="8"/><path class="thin" d="M6 48h196M20 36h50"/><rect class="thin" x="20" y="60" width="78" height="46" rx="5"/><rect class="thin" x="110" y="60" width="78" height="46" rx="5"/><rect class="thin" x="20" y="116" width="78" height="46" rx="5"/><rect class="thin" x="110" y="116" width="78" height="46" rx="5"/><text x="59" y="89" text-anchor="middle">38</text><text x="149" y="89" text-anchor="middle">40</text><text x="59" y="145" text-anchor="middle">27</text><text x="149" y="145" text-anchor="middle">31</text><path d="M70 200h68M104 174v26"/>
+<rect x="262" y="42" width="76" height="116" rx="6"/><path d="M262 80h76M262 119h76"/><path class="thin" d="M276 61h30M276 100h30M276 139h30"/><path class="solid" d="M324 59a2.500 2.500 0 1 0 .1 0zM324 98a2.500 2.500 0 1 0 .1 0zM324 137a2.500 2.500 0 1 0 .1 0z"/>
+<path class="none dash" d="M208 100h50M344 100h58"/>
+<rect x="410" y="10" width="104" height="184" rx="14"/><path class="thin" d="M410 102h104M462 30v144M446 184h32"/><text x="436" y="72" text-anchor="middle">38</text><text x="488" y="72" text-anchor="middle">40</text><text x="436" y="144" text-anchor="middle">27</text><text x="488" y="144" text-anchor="middle">31</text>
+<circle class="hot solid travel go-anim" r="7" style="offset-path:path('M208 100H396')"/>
+</svg>
+    <div class="facts">
+      <div>
+        <h3>A site at the edge</h3>
+        <p>Nuxt and Vue, served by a Cloudflare Worker. Every push to the main branch builds and deploys it.</p>
       </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 6.1 18 6.4 18 6.4c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        Discord.js v14
+      <div>
+        <h3>Search with its own index</h3>
+        <p>Meilisearch holds every printed card, with card data and prices from Scryfall.</p>
       </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M21 7v10l-9 5-9-5V7l9-5 9 5z"/></svg>
-        Supabase (Postgres)
+      <div>
+        <h3>Sign in with Discord</h3>
+        <p>Accounts, lists and collections live in Supabase, on Postgres.</p>
       </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93V18c0-.55-.45-1-1-1s-1 .45-1 1v1.93C7.06 19.48 4.52 16.94 4.07 14H6c.55 0 1-.45 1-1s-.45-1-1-1H4.07C4.52 9.06 7.06 6.52 10 6.07V8c0 .55.45 1 1 1s1-.45 1-1V6.07c2.94.45 5.48 2.99 5.93 5.93H16c-.55 0-1 .45-1 1s.45 1 1 1h1.93c-.45 2.94-2.99 5.48-5.93 5.93z"/></svg>
-        MeiliSearch
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185v-4.51a.186.186 0 0 0-.186-.185h-2.119a.185.185 0 0 0-.185.185v4.51c0 .102.083.185.185.185M13.17 0H2.547a.185.185 0 0 0-.185.185v19.726c0 .102.083.185.185.185H13.17a.185.185 0 0 0 .184-.185V.185A.185.185 0 0 0 13.17 0z"/></svg>
-        Docker
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
-        GitHub Actions CI
+      <div>
+        <h3>One game, every screen</h3>
+        <p>A Kotlin server keeps the score of each game. The Discord activity and the mobile app both show that same game.</p>
       </div>
     </div>
-  </div>
+  </section>
 
 </div>
+<p class="note">PlaneswalkerHub is unofficial fan content, not approved or endorsed by Wizards of the Coast.</p>
 
-<footer>
-  <a href="index.html">← All projects</a> · <a href="https://github.com/FlorianTranier/planeswalkerhub-tracker-bot" target="_blank" rel="noopener">GitHub</a>
+<h2 class="work-title">Other products</h2>
+<ul class="others">
+    <li><a href="jonction.html">Jonction</a><p>Finds the fairest place for a group to meet, in ten French cities.</p></li>
+    <li><a href="yauviz.html">Yauviz</a><p>A YouTube video’s sound, without the video, drawn live.</p></li>
+    <li><a href="cre8call.html">Cre8Call</a><p>Opens a Discord voice room when you walk in, and clears it once everyone has left.</p></li>
+    <li><a href="gam8.html">Gam8</a><p>A Discord bot that finds teammates for up to four games at once.</p></li>
+    <li><a href="servelink.html">ServeLink</a><p>Shares any folder over HTTP, behind an API key.</p></li>
+    <li><a href="planeswalkerhub-tracker.html">PlaneswalkerHub Tracker</a><p>Logs Commander games and win rates in Discord.</p></li>
+</ul>
+</main>
+
+<footer class="back" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:florian@tranier.dev">florian@tranier.dev</a>
+    <ul>
+      <li><a href="https://github.com/FlorianTranier">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/florian-tranier-89967611b/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <svg class="draw" viewBox="0 0 240 120" style="--n:5" aria-hidden="true" focusable="false">
+<path d="M10 14l50 14v84L10 98zM60 28l50-14v84l-50 14zM110 14l50 14v84l-50-14z"/><path class="thin" d="M20 34l28 8M20 46l28 8M72 42l26-7M72 54l26-7M72 66l18-5"/><circle class="thin" cx="135" cy="52" r="9"/><path class="thin" d="M120 78l30 8"/>
+<g class="hot flap go-anim"><path d="M160 28l50-14v84l-50 14z"/><path class="thin" d="M172 46l26-7M172 60l26-7M172 74l18-5"/></g>
+</svg>
 </footer>
 
 </body>

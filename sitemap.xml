@@ -11,12 +11,32 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://florian.tranier.dev/gam8.html</loc>
+    <loc>https://florian.tranier.dev/planeswalkerhub.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://florian.tranier.dev/servelink.html</loc>
+    <loc>https://florian.tranier.dev/fr/planeswalkerhub.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/jonction.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/fr/jonction.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/yauviz.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/fr/yauviz.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,7 +46,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://florian.tranier.dev/planeswalkerhub.html</loc>
+    <loc>https://florian.tranier.dev/fr/cre8call.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/gam8.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/fr/gam8.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/servelink.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/fr/servelink.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/planeswalkerhub-tracker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://florian.tranier.dev/fr/planeswalkerhub-tracker.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

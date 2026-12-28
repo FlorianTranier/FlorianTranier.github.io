@@ -3,163 +3,159 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cre8Call — Dynamic Discord Voice Channel Manager · Florian Tranier</title>
-  <meta name="description" content="Cre8Call is a Discord bot that auto-generates temporary voice channels on demand and deletes them when empty, using Discord.js and Redis for state management." />
+  <title>Cre8Call · Florian Tranier</title>
+  <meta name="description" content="Opens a Discord voice room when you walk in, and clears it once everyone has left." />
   <meta name="author" content="Florian Tranier" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#dce8f2" />
   <link rel="canonical" href="https://florian.tranier.dev/cre8call.html" />
+  <link rel="alternate" hreflang="en" href="https://florian.tranier.dev/cre8call.html" />
+  <link rel="alternate" hreflang="fr" href="https://florian.tranier.dev/fr/cre8call.html" />
+  <link rel="alternate" hreflang="x-default" href="https://florian.tranier.dev/cre8call.html" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://florian.tranier.dev/cre8call.html" />
-  <meta property="og:title" content="Cre8Call — Dynamic Discord Voice Channel Manager · Florian Tranier" />
-  <meta property="og:description" content="Cre8Call is a Discord bot that auto-generates temporary voice channels on demand and deletes them when empty, using Discord.js and Redis for state management." />
+  <meta property="og:title" content="Cre8Call · Florian Tranier" />
+  <meta property="og:description" content="Opens a Discord voice room when you walk in, and clears it once everyone has left." />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/23231506?v=4" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@flotranier" />
-  <meta name="twitter:title" content="Cre8Call — Dynamic Discord Voice Channel Manager · Florian Tranier" />
-  <meta name="twitter:description" content="Cre8Call auto-generates temporary Discord voice channels on demand and cleans them up automatically via Redis-backed listeners." />
+  <meta name="twitter:title" content="Cre8Call · Florian Tranier" />
+  <meta name="twitter:description" content="Opens a Discord voice room when you walk in, and clears it once everyone has left." />
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareSourceCode",
-    "name": "Cre8Call",
-    "description": "A Discord bot that auto-generates temporary voice channels on demand and removes them when empty, backed by Redis for persistent state.",
-    "url": "https://florian.tranier.dev/cre8call.html",
-    "codeRepository": "https://github.com/FlorianTranier/Cre8Call",
-    "programmingLanguage": "JavaScript",
-    "author": { "@type": "Person", "name": "Florian Tranier", "url": "https://florian.tranier.dev/" }
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Cre8Call",
+  "description": "Opens a Discord voice room when you walk in, and clears it once everyone has left.",
+  "url": "https://florian.tranier.dev/cre8call.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Florian Tranier",
+    "url": "https://florian.tranier.dev/"
+  },
+  "codeRepository": "https://github.com/FlorianTranier/Cre8Call",
+  "programmingLanguage": "JavaScript"
+}
   </script>
 
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <span class="nav-logo">Florian<span> </span>Tranier</span>
-    <div class="nav-links">
-      <a href="index.html">Projects</a>
-      <a href="https://github.com/FlorianTranier" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-</nav>
+<header class="top">
+  <a class="brand" href="index.html">Florian Tranier</a>
+  <nav aria-label="Main">
+    <a href="index.html#products">All products</a>
+    <a href="index.html#work">Work</a>
+    <a href="#contact">Contact</a>
+    <a href="fr/cre8call.html" lang="fr" hreflang="fr">Français</a>
+    <label class="still"><input type="checkbox" id="still" />Pause drawings</label>
+  </nav>
+</header>
 
-<div class="project-page">
+<main>
+<div class="sheet leaf">
 
-  <a class="back-link" href="index.html">
-    <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-    Back to projects
-  </a>
-
-  <div class="project-header">
-    <div class="project-icon" style="background:rgba(62,207,142,0.12)">🎙️</div>
-    <div class="project-header-info">
+  <section class="half use">
+    <div>
       <h1>Cre8Call</h1>
-      <p>Dynamic voice channel generator and manager for Discord</p>
-      <div class="project-header-badges">
-        <span class="tag lang" style="color:#f1e05a">JavaScript</span>
-        <span class="tag">Discord.js v14</span>
-        <span class="tag">Redis</span>
-        <span class="tag">Docker</span>
+      <p class="lead">Opens a Discord voice room when you walk in, and clears it once everyone has left.</p>
+      <ul class="links">
+        <li><a href="https://github.com/FlorianTranier/Cre8Call">Source on GitHub</a></li>
+      </ul>
+    </div>
+    <svg class="draw" viewBox="0 0 180 290" style="--n:0" aria-hidden="true" focusable="false">
+<path d="M4 282h172"/><rect x="24" y="208" width="132" height="74"/><rect x="74" y="228" width="34" height="54"/><path class="solid" d="M101 254a2.4 2.4 0 1 0 .1 0z"/><path class="thin" d="M36 226h24M48 214v24"/><g transform="translate(134 254) scale(1)"><path d="M-12 26c0-24 24-24 24 0z"/><circle cx="0" cy="-2" r="8"/></g>
+<rect x="24" y="136" width="132" height="72"/><g transform="translate(58 180) scale(1)"><path d="M-12 26c0-24 24-24 24 0z"/><circle cx="0" cy="-2" r="8"/></g><g transform="translate(118 180) scale(1)"><path d="M-12 26c0-24 24-24 24 0z"/><circle cx="0" cy="-2" r="8"/></g><path class="none thin" d="M74 166q5 6 0 12M80 162q8 10 0 20M102 166q-5 6 0 12M96 162q-8 10 0 20"/><path class="thin" d="M88 136v14M82 150h12"/>
+<g class="hot"><g class="room go-anim"><rect x="24" y="64" width="132" height="72"/><path d="M16 64h148L142 40H38z"/><path class="thin" d="M120 40V24h12v16"/></g>
+<g class="guest go-anim"><g transform="translate(80 108) scale(1)"><path d="M-12 26c0-24 24-24 24 0z"/><circle cx="0" cy="-2" r="8"/></g><path class="none" d="M71 104c0-15 18-15 18 0"/><path class="none thin" d="M98 94q5 6 0 12M105 90q8 10 0 20"/></g></g>
+</svg>
+    <div class="facts">
+      <h2 class="sr">How to use it</h2>
+      <div>
+        <h3>Set it up once</h3>
+        <p><code>/setup</code> creates the category and the “Join to create” channel.</p>
+      </div>
+      <div>
+        <h3>Walk in</h3>
+        <p>Join that channel and you are moved straight into a room of your own.</p>
+      </div>
+      <div>
+        <h3>Make it yours</h3>
+        <p>A button lets the owner rename the room and limit its size.</p>
+      </div>
+      <div>
+        <h3>Walk out</h3>
+        <p>The last one out makes the room disappear. If the owner leaves first, someone else can take over.</p>
       </div>
     </div>
-    <div class="project-header-actions">
-      <a class="btn btn-ghost" href="https://github.com/FlorianTranier/Cre8Call" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 6.1 18 6.4 18 6.4c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        View on GitHub
-      </a>
+  </section>
+
+  <section class="half made">
+    <div>
+      <h2>How it is built</h2>
+      <p class="lead">A small Node.js bot with a good memory.</p>
     </div>
-  </div>
-
-  <!-- Overview -->
-  <div class="prose-section">
-    <h2>Overview</h2>
-    <p>
-      Cre8Call solves a classic Discord server problem: managing voice channels manually is tedious. Server admins either create too many permanent channels that sit empty, or too few — forcing users to pile into the same room.
-    </p>
-    <p>
-      Cre8Call automates this entirely. A single "generator" voice channel acts as an entry point — the moment a user joins it, the bot creates a fresh, dedicated voice channel just for them and moves them in. When everyone leaves, the channel is cleaned up automatically. Redis is used to track channel state across bot restarts, ensuring no orphaned channels are left behind.
-    </p>
-  </div>
-
-  <!-- Use Cases -->
-  <div class="prose-section">
-    <h2>Use Cases</h2>
-    <div class="use-case-grid">
-      <div class="use-case-card">
-        <div class="uc-icon">🎮</div>
-        <h3>Gaming servers</h3>
-        <p>Separate groups of players into their own rooms without manual channel creation.</p>
+    <svg class="draw" viewBox="0 0 560 214" style="--n:4.6" aria-hidden="true" focusable="false">
+<path d="M6 190h250"/><path d="M20 190V70h56v120zM102 190V70h56v120zM184 190V70h56v120z"/><path class="solid" d="M66 128a3 3 0 1 0 .1 0zM148 128a3 3 0 1 0 .1 0zM230 128a3 3 0 1 0 .1 0z"/><path class="thin" d="M32 86h32M114 86h32M196 86h32M32 98h20M114 98h24M196 98h16"/><path class="none dash" d="M264 120h44"/>
+<rect x="318" y="30" width="228" height="160" rx="8"/><path class="thin" d="M334 52h196"/><path d="M356 78v10M408 78v10M460 78v10M512 78v10"/><g class=""><circle class="none" cx="356" cy="96" r="9"/><path d="M356 105v30M356 123h8M356 131h6"/></g><g class=""><circle class="none" cx="408" cy="96" r="9"/><path d="M408 105v30M408 123h8M408 131h6"/></g><g class="hot lands go-anim"><circle class="none" cx="460" cy="96" r="9"/><path d="M460 105v30M460 123h8M460 131h6"/></g>
+</svg>
+    <div class="facts">
+      <div>
+        <h3>It listens</h3>
+        <p>Built on discord.js, it follows who enters and leaves the voice channels.</p>
       </div>
-      <div class="use-case-card">
-        <div class="uc-icon">📚</div>
-        <h3>Study communities</h3>
-        <p>Let members spin up private focus rooms on demand, then vanish when done.</p>
+      <div>
+        <h3>It remembers</h3>
+        <p>Redis keeps each room and its owner, so a restart forgets nothing.</p>
       </div>
-      <div class="use-case-card">
-        <div class="uc-icon">💼</div>
-        <h3>Work servers</h3>
-        <p>Auto-provision meeting rooms for teams without cluttering the channel list.</p>
+      <div>
+        <h3>It sweeps</h3>
+        <p>Rooms that emptied while the bot was offline are removed as soon as it comes back.</p>
       </div>
-      <div class="use-case-card">
-        <div class="uc-icon">🧹</div>
-        <h3>Self-cleaning rooms</h3>
-        <p>Empty channels are removed automatically — the server stays organised at all times.</p>
+      <div>
+        <h3>It names things</h3>
+        <p>Rooms get silly French names, such as “Le Bunker des Canards”, put together from themed lists.</p>
       </div>
     </div>
-  </div>
-
-  <!-- How it Works -->
-  <div class="prose-section">
-    <h2>How It Works</h2>
-    <ul class="feature-list">
-      <li>Admin designates one or more voice channels as <em>generator channels</em></li>
-      <li>When a user joins a generator channel, the bot creates a new private voice channel and moves them in instantly</li>
-      <li>The new channel's ID is stored in Redis so state survives bot restarts</li>
-      <li>An empty-channel listener continuously monitors channels; as soon as the last member leaves, the channel is deleted</li>
-      <li>Slash commands let admins configure which channels act as generators</li>
-      <li>No leftover channels — Redis ensures consistency even after crashes or redeploys</li>
-    </ul>
-  </div>
-
-  <!-- Tech Stack -->
-  <div class="prose-section">
-    <h2>Tech Stack</h2>
-    <div class="tech-grid">
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-        JavaScript (ESM)
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 6.1 18 6.4 18 6.4c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        Discord.js v14
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M0 0v24h24V0zm17.777 17.777H6.223V6.223h11.554z"/></svg>
-        Redis
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185v-4.51a.186.186 0 0 0-.186-.185h-2.119a.185.185 0 0 0-.185.185v4.51c0 .102.083.185.185.185M13.17 0H2.547a.185.185 0 0 0-.185.185v19.726c0 .102.083.185.185.185H13.17a.185.185 0 0 0 .184-.185V.185A.185.185 0 0 0 13.17 0z"/></svg>
-        Docker
-      </div>
-      <div class="tech-chip">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
-        GatewayIntents (Voice)
-      </div>
-    </div>
-  </div>
+  </section>
 
 </div>
 
-<footer>
-  <a href="index.html">← All projects</a> · <a href="https://github.com/FlorianTranier/Cre8Call" target="_blank" rel="noopener">GitHub</a>
+<h2 class="work-title">Other products</h2>
+<ul class="others">
+    <li><a href="planeswalkerhub.html">PlaneswalkerHub</a><p>Search every Magic card, build decks, track your collection and your games.</p></li>
+    <li><a href="jonction.html">Jonction</a><p>Finds the fairest place for a group to meet, in ten French cities.</p></li>
+    <li><a href="yauviz.html">Yauviz</a><p>A YouTube video’s sound, without the video, drawn live.</p></li>
+    <li><a href="gam8.html">Gam8</a><p>A Discord bot that finds teammates for up to four games at once.</p></li>
+    <li><a href="servelink.html">ServeLink</a><p>Shares any folder over HTTP, behind an API key.</p></li>
+    <li><a href="planeswalkerhub-tracker.html">PlaneswalkerHub Tracker</a><p>Logs Commander games and win rates in Discord.</p></li>
+</ul>
+</main>
+
+<footer class="back" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:florian@tranier.dev">florian@tranier.dev</a>
+    <ul>
+      <li><a href="https://github.com/FlorianTranier">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/florian-tranier-89967611b/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <svg class="draw" viewBox="0 0 240 120" style="--n:5" aria-hidden="true" focusable="false">
+<path d="M10 14l50 14v84L10 98zM60 28l50-14v84l-50 14zM110 14l50 14v84l-50-14z"/><path class="thin" d="M20 34l28 8M20 46l28 8M72 42l26-7M72 54l26-7M72 66l18-5"/><circle class="thin" cx="135" cy="52" r="9"/><path class="thin" d="M120 78l30 8"/>
+<g class="hot flap go-anim"><path d="M160 28l50-14v84l-50 14z"/><path class="thin" d="M172 46l26-7M172 60l26-7M172 74l18-5"/></g>
+</svg>
 </footer>
 
 </body>
