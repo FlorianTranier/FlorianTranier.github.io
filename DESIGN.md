@@ -100,7 +100,7 @@ components:
 
 La page est une notice illustrée ouverte à plat : des volets inégaux séparés par des plis en pointillés, fermés en haut et en bas par un filet plein. Chaque volet explique une chose avec un seul petit dessin au trait, qui exécute ce que la chose fait. L'ensemble est calme, lisible, concret ; la couleur et le mouvement ne servent qu'à désigner la pièce qui agit.
 
-Ce monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre tout le site : la page d'accueil et une page par produit, en anglais à la racine et en français sous `fr/`, avec une seule feuille de style, `style.css`.
+Ce monde refuse la grille de portfolio faite de captures d'écran, d'étiquettes et de cartes à icônes. Il couvre tout le site : la page d'accueil, une page par produit et une page de compétences, en anglais à la racine et en français sous `fr/`, avec une seule feuille de style, `style.css`.
 
 **Key Characteristics:**
 - Papier bleu pâle, une seule encre bleu nuit, Onest.
@@ -138,7 +138,7 @@ Une palette à deux voix, papier et encre, plus un signal de mouvement.
 Une seule famille, géométrique et ouverte : la hiérarchie vient de la taille et de la graisse.
 
 ### Hierarchy
-- **Product name** (700, clamp(2rem, 4.7vw, 4.25rem), 1, -0.035em ; 10.4vw sous 1080px) : le titre d'une page produit, et rien d'autre.
+- **Product name** (700, clamp(2rem, 4.7vw, 4.25rem), 1, -0.035em ; 10.4vw sous 1080px) : le titre d'une page produit ou de la page de compétences, et rien d'autre.
 - **Display** (700, clamp(2.25rem, 3.2vw, 2.875rem), 1.1, -0.03em) : le nom, les titres « Work » et « Contact ».
 - **Headline** (700, clamp(2rem, 3vw, 2.625rem), 1.1, -0.02em) : titres des grands volets.
 - **Title** (700, 1.4375rem, 1.1, -0.02em) : titres des autres volets.
@@ -158,7 +158,9 @@ L'expérience suit sur une seconde feuille de même construction, à égalité a
 
 Une **page produit** est une seule feuille pliée une fois : l'usage à gauche, la fabrication à droite sur papier éclairé. Les deux moitiés partagent trois rangées (titre, dessin, faits) par `subgrid`, pour que les dessins restent à la même hauteur. Les commandes ou le code passent dans une bande sous le pli, sur toute la largeur. Suivent la liste des autres produits, sans ordre, puis le dos.
 
-- **1299px et moins** : le menu passe sous le nom.
+La **page de compétences** réutilise la feuille à volets pour six domaines dessinés, puis une feuille de bandes `1fr 3fr` : une famille d'outils par bande, chaque outil suivi de l'endroit où il a servi. Aucun niveau, pourcentage ni logo.
+
+- **1424px et moins** : sur l'accueil, le menu passe sous le nom.
 - **1080px et moins** : les volets se réorganisent sur une, deux ou trois colonnes ; les deux moitiés d'une page produit s'empilent.
 - **680px et moins** : les feuilles deviennent une colonne de volets, avec des dessins à hauteur fixe ; le dos passe sur une colonne.
 
