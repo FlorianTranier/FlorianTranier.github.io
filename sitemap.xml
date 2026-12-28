@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://florian.tranier.dev/fr/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://florian.tranier.dev/gam8.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
