@@ -54,7 +54,8 @@ h1, h2, h3 { line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
   padding: 20px var(--edge);
 }
 .top h1 { font-size: clamp(2.25rem, 3.2vw, 2.875rem); letter-spacing: -0.03em; }
-.top:has(> p) { display: grid; grid-template-columns: auto minmax(0, 27em) 1fr; }
+.top:has(> p) { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; }
+.top > p { max-width: 27em; }
 .top:has(> p) nav { justify-self: end; }
 .top nav { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; font-weight: 600; }
 .top nav a { text-decoration: none; padding: 6px 0; }
