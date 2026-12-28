@@ -29,14 +29,16 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 - **Ferme :** HTML/CSS statique, sans framework ni étape de build.
 - **Langues :** le site doit exister en anglais et en français. Seul l'anglais existe aujourd'hui.
 - **URL :** les adresses des pages peuvent changer, fusionner ou disparaître librement. En cas de changement, mettre à jour `sitemap.xml`, les URL canoniques et les liens internes.
+- **À ajouter au site :** PlaneswalkerHub (le site lui-même), Jonction et Yauviz, absents aujourd'hui.
+- **Statut des projets :** Florian les maintient tous en parallèle. Ils n'ont pas d'ordre et ne doivent pas être numérotés ; PlaneswalkerHub et Gam8 sont les plus aboutis.
+- **Expérience et projets :** à égalité sur le site.
 - **Décisions ouvertes :**
-  - Des projets manquent sur le site ; leur liste reste à fournir par Florian.
   - L'organisation des deux langues (URL, langue par défaut, sélecteur) n'est pas décidée.
 
 ## Brand Commitments
 
 - Nom : Florian Tranier. Intitulé affiché : Backend & DevOps Engineer.
-- Noms des projets à conserver tels quels : Gam8, ServeLink, Cre8Call, PlaneswalkerHub Tracker.
+- Noms des projets à conserver tels quels : PlaneswalkerHub, Jonction, Yauviz, Gam8, ServeLink, Cre8Call, PlaneswalkerHub Tracker.
 
 ## Evidence on Hand
 
@@ -46,6 +48,10 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
   - ServeLink (`servelink.html`) : serveur de fichiers HTTP en Go, image Docker `blanymon/servelink`.
   - Cre8Call (`cre8call.html`) : bot Discord de salons vocaux temporaires.
   - PlaneswalkerHub Tracker (`planeswalkerhub.html`) : bot Discord de suivi de parties Commander, lié à planeswalkerhub.com.
+- **Produits en ligne, sans fiche sur le site :**
+  - PlaneswalkerHub (`https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
+  - Jonction (`https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises.
+  - Yauviz (`https://yauviz.tech.tranier.dev`) : l'audio d'une vidéo YouTube, sans la vidéo, avec un visualiseur en temps réel.
 - **Images :** `favicon.svg` et l'avatar GitHub, chargé à distance.
 - **Absents, à ne pas inventer :** captures d'écran des produits, chiffres d'usage, témoignages, clients, presse.
 
