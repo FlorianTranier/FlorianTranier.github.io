@@ -37,6 +37,9 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 - Nom : Florian Tranier. Intitulé affiché : Backend & DevOps Engineer.
 - Noms des projets à conserver tels quels : PlaneswalkerHub, Jonction, Yauviz, Gam8, ServeLink, Cre8Call, PlaneswalkerHub Tracker.
 
+- **Accroches :** la première phrase d'un produit dit ce qu'il apporte, jamais une limite (nombre de villes, de jeux, fonction absente). Les limites utiles vont dans le détail de la page.
+- **Qualité avant quantité :** ne pas mettre en avant le nombre de produits.
+
 ## Evidence on Hand
 
 - **Expérience** (`index.html`) : Nanolike (depuis nov. 2023), Revolution Entertainment Services · Setkeeper (2022-2023), Appstud (2018-2022, plus de 20 projets), Matrixcel (2018).
@@ -47,7 +50,7 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
   - PlaneswalkerHub Tracker (`planeswalkerhub-tracker.html`) : bot Discord de suivi de parties Commander, lié à planeswalkerhub.com.
 - **Produits en ligne, au code privé :**
   - PlaneswalkerHub (`planeswalkerhub.html`, `https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
-  - Jonction (`jonction.html`, `https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises.
+  - Jonction (`jonction.html`, `https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises (à dire dans le détail, pas en accroche).
   - Yauviz (`yauviz.html`, `https://yauviz.tech.tranier.dev`) : l'audio d'une vidéo YouTube, sans la vidéo, avec un visualiseur en temps réel.
 - **Images :** `favicon.svg` et l'avatar GitHub, chargé à distance.
 - **Absents, à ne pas inventer :** captures d'écran des produits, chiffres d'usage, témoignages, clients, presse.
