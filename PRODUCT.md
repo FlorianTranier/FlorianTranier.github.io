@@ -52,7 +52,7 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
   - PlaneswalkerHub (`planeswalkerhub.html`, `https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
   - Jonction (`jonction.html`, `https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises (à dire dans le détail, pas en accroche).
   - Yauviz (`yauviz.html`, `https://yauviz.tech.tranier.dev`) : l'audio d'une vidéo YouTube, sans la vidéo, avec un visualiseur en temps réel.
-- **Images :** `favicon.svg` et l'avatar GitHub, chargé à distance.
+- **Images :** `favicon.svg`, les images de partage de `assets/share/` (une pour l'accueil et les compétences, une par produit) et l'avatar GitHub, cité à distance dans les données structurées.
 - **Absents, à ne pas inventer :** captures d'écran des produits, chiffres d'usage, témoignages, clients, presse.
 
 ## Product Principles

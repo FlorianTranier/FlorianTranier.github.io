@@ -205,7 +205,7 @@ Case native restylée (20px, bordure encre de 2px, rayon 4px), pleine quand coch
 Le pied de page inverse la feuille : fond encre, texte et trait en papier ciel, titre, adresse en grand, liens, et un dessin de notice repliée dont le dernier volet est corail.
 
 ### Dessins animés (composant signature)
-SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.hot`. Ils sont recopiés dans chaque page qui les montre : **un dessin de produit se modifie dans `index.html`, dans la page du produit, et dans les deux mêmes pages sous `fr/`.**
+SVG en ligne, `aria-hidden`, au trait `currentColor`. La pièce mobile porte `.hot`. Ils sont recopiés dans chaque page qui les montre : **un dessin de produit se modifie dans `index.html`, dans la page du produit, et dans les deux mêmes pages sous `fr/`.** Relancer ensuite `python3 assets/share/render.py`, qui refait les images de partage à partir de l'accueil.
 
 ## Do's and Don'ts
 
