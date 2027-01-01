@@ -48,7 +48,7 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
   - Gam8 (`gam8.html`) : bot Discord pour trouver des partenaires de jeu, avec lien d'installation.
   - ServeLink (`servelink.html`) : serveur de fichiers HTTP en Go, image Docker `blanymon/servelink`.
   - Cre8Call (`cre8call.html`) : bot Discord de salons vocaux temporaires.
-  - PlaneswalkerHub Tracker (`planeswalkerhub-tracker.html`) : bot Discord de suivi de parties Commander, lié à planeswalkerhub.com.
+  - PlaneswalkerHub Tracker (`planeswalkerhub-tracker.html`) : application Discord unique, présentée sur `https://planeswalkerhub.com/discord-tools` : une activité (compteur de points de vie partagé en direct) et des commandes (résultats, statistiques). Le code du bot est public. L'application mobile est en préparation.
 - **Produits en ligne, au code privé :**
   - PlaneswalkerHub (`planeswalkerhub.html`, `https://planeswalkerhub.com`) : recherche de cartes Magic, decks, collection et suivi de parties.
   - Jonction (`jonction.html`, `https://jonction.app`) : trouve le point de rendez-vous le plus juste, dans dix villes françaises (à dire dans le détail, pas en accroche).

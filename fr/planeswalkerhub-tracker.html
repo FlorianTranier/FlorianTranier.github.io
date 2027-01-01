@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PlaneswalkerHub Tracker · Florian Tranier</title>
-  <meta name="description" content="Note les parties de Commander dans Discord et tient les taux de victoire de chacun." />
+  <meta name="description" content="Suit vos parties de Commander en direct dans Discord, et garde les résultats." />
   <meta name="author" content="Florian Tranier" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#dce8f2" />
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:url" content="https://florian.tranier.dev/fr/planeswalkerhub-tracker.html" />
   <meta property="og:title" content="PlaneswalkerHub Tracker · Florian Tranier" />
-  <meta property="og:description" content="Note les parties de Commander dans Discord et tient les taux de victoire de chacun." />
+  <meta property="og:description" content="Suit vos parties de Commander en direct dans Discord, et garde les résultats." />
   <meta property="og:image" content="https://florian.tranier.dev/assets/share/planeswalkerhub-tracker.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -28,7 +28,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@flotranier" />
   <meta name="twitter:title" content="PlaneswalkerHub Tracker · Florian Tranier" />
-  <meta name="twitter:description" content="Note les parties de Commander dans Discord et tient les taux de victoire de chacun." />
+  <meta name="twitter:description" content="Suit vos parties de Commander en direct dans Discord, et garde les résultats." />
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
@@ -36,7 +36,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
   "name": "PlaneswalkerHub Tracker",
-  "description": "Note les parties de Commander dans Discord et tient les taux de victoire de chacun.",
+  "description": "Suit vos parties de Commander en direct dans Discord, et garde les résultats.",
   "url": "https://florian.tranier.dev/fr/planeswalkerhub-tracker.html",
   "inLanguage": "fr",
   "author": {
@@ -73,10 +73,10 @@
   <section class="half use">
     <div>
       <h1>PlaneswalkerHub Tracker</h1>
-      <p class="lead">Note les parties de Commander dans Discord et tient les taux de victoire de chacun.</p>
+      <p class="lead">Suit vos parties de Commander en direct dans Discord, et garde les résultats.</p>
       <ul class="links">
         <li><a href="https://planeswalkerhub.com/discord-tools">L’ajouter depuis PlaneswalkerHub</a></li>
-        <li><a href="https://github.com/FlorianTranier/planeswalkerhub-tracker-bot">Code sur GitHub</a></li>
+        <li><a href="https://github.com/FlorianTranier/planeswalkerhub-tracker-bot">Code du bot sur GitHub</a></li>
       </ul>
     </div>
     <svg class="draw" viewBox="0 0 240 110" style="--n:0" aria-hidden="true" focusable="false">
@@ -88,20 +88,20 @@
     <div class="facts">
       <h2 class="sr">Comment s’en servir</h2>
       <div>
-        <h3>Notez la partie</h3>
-        <p>Jusqu’à cinq joueurs, leurs commandants et leur classement. Les invités comptent aussi.</p>
+        <h3>Ouvrez-le dans le salon</h3>
+        <p>Dans un salon vocal ou textuel, ouvrez les activités et choisissez PlaneswalkerHub. Chacun rejoint depuis son Discord, sur ordinateur ou téléphone.</p>
       </div>
       <div>
-        <h3>Regardez un joueur</h3>
-        <p>Taux de victoire et place moyenne, à trois, quatre ou cinq.</p>
+        <h3>Jouez</h3>
+        <p>Points de vie, poison et blessures de commandant restent à jour pour toute la table, avec la recherche de cartes et de règles sous la main.</p>
       </div>
       <div>
-        <h3>Regardez un commandant</h3>
-        <p>Voyez lesquels gagnent le plus dans votre groupe.</p>
+        <h3>Gardez le résultat</h3>
+        <p>L’hôte l’enregistre en fin de partie, ou n’importe qui le note avec une commande. Les invités comptent aussi.</p>
       </div>
       <div>
         <h3>Tranchez un débat</h3>
-        <p>Comparez deux joueurs en face-à-face, ou remontez l’historique.</p>
+        <p>Taux de victoire par joueur ou par commandant, face-à-face, parties passées&nbsp;: demandez dans Discord, ou regardez sur PlaneswalkerHub.</p>
       </div>
     </div>
   </section>
@@ -109,13 +109,17 @@
   <section class="half made">
     <div>
       <h2>Comment c’est fait</h2>
-      <p class="lead">Un bot Discord posé sur une base de données et un index de cartes.</p>
+      <p class="lead">Une activité Discord pour la partie, un bot pour l’historique, et PlaneswalkerHub derrière les deux.</p>
     </div>
     <svg class="draw" viewBox="0 0 560 214" style="--n:4.6" aria-hidden="true" focusable="false">
 <rect x="6" y="14" width="270" height="38" rx="6"/><text x="20" y="39">/register atr</text><path d="M137 24v18"/><rect x="6" y="62" width="270" height="140" rx="6"/><g class="thin"><path d="M22 86h110M22 118h150M22 150h90M22 182h130"/><path d="M236 78h20v16h-20zM236 110h20v16h-20zM236 142h20v16h-20zM236 174h20v16h-20z"/></g><rect class="hot none pick go-anim" x="12" y="134" width="258" height="32" rx="5"/><path class="none dash" d="M286 107h60"/>
 <rect x="436" y="8" width="112" height="56" rx="5"/><path class="thin" d="M436 26h112M436 45h112M474 8v56"/><rect x="356" y="79" width="112" height="56" rx="5"/><path class="thin" d="M356 97h112M356 116h112M394 79v56"/><rect x="436" y="150" width="112" height="56" rx="5"/><path class="thin" d="M436 168h112M436 187h112M474 150v56"/>
 </svg>
     <div class="facts">
+      <div>
+        <h3>Une partie en direct</h3>
+        <p>L’activité, faite avec Nuxt, parle en WebSocket à un serveur Kotlin qui tient la partie. L’application mobile en préparation utilise le même serveur.</p>
+      </div>
       <div>
         <h3>Des noms complétés</h3>
         <p>Meilisearch propose les commandants pendant la saisie : personne n’a à épeler « Atraxa, Praetors’ Voice ».</p>
@@ -128,10 +132,6 @@
         <h3>Chaque place compte</h3>
         <p>Le bot retient le classement, du premier au cinquième, pas seulement le vainqueur.</p>
       </div>
-      <div>
-        <h3>Publié à chaque push</h3>
-        <p>GitHub Actions déclare les commandes à Discord et publie l’image Docker.</p>
-      </div>
     </div>
   </section>
 
@@ -139,7 +139,7 @@
     <h2>Pourquoi je l’ai fait</h2>
     <div>
       <p>Dans mon groupe, personne ne notait les parties. Des applications le font, mais elles s’arrêtent là&nbsp;: je voulais relier les résultats à ce que les joueurs ont déjà sur PlaneswalkerHub.</p>
-      <p>Maintenant, quand un deck est trop fort pour notre table, on a des preuves.</p>
+      <p>Sous forme d’activité Discord, il permet de suivre une partie à distance tout en discutant, et il se prend aussi bien en main sur un téléphone, autour d’une table. Et quand un deck est trop fort pour notre groupe, on a maintenant des preuves.</p>
     </div>
   </section>
 
