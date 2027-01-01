@@ -21,7 +21,7 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 ## Operating Context
 
 - Site public servi sur `florian.tranier.dev` (fichier `CNAME`), depuis le dépôt `FlorianTranier.github.io`.
-- Une page d'accueil en anglais (`/`) et en français (`/fr/`) : produits, métier, contact. Chaque produit a sa page, dans les deux langues : usage, puis fabrication. Une page de compétences (`skills.html`) relie chaque outil à l'endroit où il a servi, d'après le README du profil GitHub et le code des projets.
+- Une page d'accueil en anglais (`/`) et en français (`/fr/`) : produits, métier, contact. Chaque produit a sa page, dans les deux langues : usage, fabrication, puis la raison de son existence, d'après les réponses de Florian. Une page de compétences (`skills.html`) relie chaque outil à l'endroit où il a servi, d'après le README du profil GitHub et le code des projets.
 - Liens sortants : GitHub, LinkedIn, email `florian@tranier.dev`, planeswalkerhub.com. Le blog `blog.tranier.dev` n'est cité que dans les données structurées.
 
 ## Capabilities and Constraints

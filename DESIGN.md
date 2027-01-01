@@ -156,7 +156,7 @@ Chaque feuille est une grille de 24 colonnes, en retrait de la marge latérale `
 
 L'expérience suit sur une seconde feuille de même construction, à égalité avec les produits. Les grandes séparations sont de 96px (72px sous 680px). Le dos est une grille `1fr minmax(0, 420px)` à fond perdu.
 
-Une **page produit** est une seule feuille pliée une fois : l'usage à gauche, la fabrication à droite sur papier éclairé. Les deux moitiés partagent trois rangées (titre, dessin, faits) par `subgrid`, pour que les dessins restent à la même hauteur. Les commandes ou le code passent dans une bande sous le pli, sur toute la largeur. Suivent la liste des autres produits, sans ordre, puis le dos.
+Une **page produit** est une seule feuille pliée une fois : l'usage à gauche, la fabrication à droite sur papier éclairé. Les deux moitiés partagent trois rangées (titre, dessin, faits) par `subgrid`, pour que les dessins restent à la même hauteur. Une bande sous le pli, sur toute la largeur, dit pourquoi Florian l'a fait, à la première personne et en deux courts paragraphes ; les commandes ou le code ont la leur, dessous. Suivent la liste des autres produits, sans ordre, puis le dos.
 
 La **page de compétences** réutilise la feuille à volets pour six domaines dessinés, puis une feuille de bandes `1fr 3fr` : une famille d'outils par bande, chaque outil suivi de l'endroit où il a servi. Aucun niveau, pourcentage ni logo.
 
