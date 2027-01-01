@@ -38,6 +38,7 @@ Florian mène ses propres produits de bout en bout : il les conçoit, les déplo
 - Noms des projets à conserver tels quels : PlaneswalkerHub, Jonction, Yauviz, Gam8, ServeLink, Cre8Call, PlaneswalkerHub Tracker.
 
 - **Accroches :** la première phrase d'un produit dit ce qu'il apporte, jamais une limite (nombre de villes, de jeux, fonction absente). Les limites utiles vont dans le détail de la page.
+- **Description de l'accueil** (moteurs de recherche et partage) : à la première personne, sur le métier et les capacités de Florian, pas sur les projets.
 - **Qualité avant quantité :** ne pas mettre en avant le nombre de produits.
 
 ## Evidence on Hand
